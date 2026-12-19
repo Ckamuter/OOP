@@ -5,6 +5,7 @@
 | 355 | [Социальная сеть](skills/355_twitter/README.md) | Medium | Наблюдатели и виды публикаций |
 | 1396 | [Метрополитен](skills/1396_underground/README.md) | Medium | Поездки и тарифные стратегии |
 | 3508 | [Маршрутизатор](skills/3508_router/README.md) | Medium | Политики обработки очереди |
+| 341 | [Вложенные списки](skills/341_iterator/README.md) | Medium | Составные объекты и итераторы |
 
 ## Как читать UML
 
